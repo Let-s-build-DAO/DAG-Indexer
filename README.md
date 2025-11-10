@@ -1,18 +1,16 @@
-# DAG-Indexer
-
 # 🧠 Quantum-Enhanced Blockchain Indexer
 
 ## 🚀 Overview
-This project aims to build a **basic blockchain indexer** powered by **Node.js**, designed for **speed, scalability, and security**.  
-The system leverages **quantum-inspired deployment techniques** (like quantum-safe encryption and low-latency server distribution) to prepare for the **next generation of blockchain infrastructure**.
+This project builds a **basic blockchain indexer** powered by **Node.js**, focused on **speed, scalability, and quantum-resistant security**.  
+It leverages **quantum-inspired deployment techniques**—like quantum-safe encryption and distributed low-latency nodes—to prepare for the next generation of blockchain infrastructure.
 
 ---
 
 ## 🎯 Objectives
-- 🧩 Develop a **modular smart contract interaction layer**
-- 🔐 Implement **quantum-resistant security** for data and API access  
-- ⚡ Reach **10,000+ transactions per second (TPS)** through efficient indexing and caching  
-- 🧪 Provide a **robust testing framework** for contract data accuracy and performance
+- 🧩 Develop a **modular smart-contract interaction layer**
+- 🔐 Implement **quantum-resistant security** for data and API access
+- ⚡ Achieve **10,000+ TPS throughput** via efficient indexing and caching
+- 🧪 Create a **robust testing framework** for performance and accuracy
 
 ---
 
@@ -24,47 +22,38 @@ The system leverages **quantum-inspired deployment techniques** (like quantum-sa
 | **Database** | PostgreSQL or MongoDB |
 | **Message Queue** | Redis Streams or RabbitMQ |
 | **Testing** | Jest + Supertest |
-| **Quantum Security Layer** | PQCrypto (Post-Quantum Cryptography Toolkit) or NIST-approved lattice algorithms |
+| **Quantum Security Layer** | PQCrypto (Post-Quantum Cryptography Toolkit) or lattice-based crypto |
 | **Deployment** | Quantum server simulation (IBM Quantum / D-Wave Hybrid Cloud) + Docker |
 
 ---
 
-## 🧱 Basic Architecture
-┌────────────────────────────┐
-│ Smart Contracts │
-│ (Deployed on EVM Chain) │
-└────────────┬───────────────┘
-│
-▼
-┌────────────────────────────┐
-│ Indexer (Node.js) │
-│ - Subscribes to events │
-│ - Parses & stores data │
-│ - Signs data w/ PQCrypto │
-└────────────┬───────────────┘
-│
-▼
-┌────────────────────────────┐
-│ Quantum-Resistant Storage │
-│ - Encrypted using lattice │
-│ - Optimized for low delay │
-└────────────┬───────────────┘
-│
-▼
-┌────────────────────────────┐
-│ API Gateway (REST/GraphQL) │
-│ - Serve indexed data fast │
-│ - Secure endpoints │
-└────────────────────────────┘
+## 🧱 Architecture Overview
+1. **Smart Contracts**  
+   - Deployed on an EVM-compatible blockchain.  
+   - Emit events whenever on-chain data changes.
 
+2. **Indexer (Node.js Service)**  
+   - Listens to contract events using Ethers.js or Web3.js.  
+   - Parses and normalizes data for storage.  
+   - Applies **post-quantum digital signatures** for integrity.
+
+3. **Quantum-Resistant Storage Layer**  
+   - Stores indexed data in PostgreSQL or MongoDB.  
+   - Data encrypted with quantum-safe algorithms.  
+   - Optimized for minimal latency and redundancy.
+
+4. **API Gateway (REST or GraphQL)**  
+   - Serves indexed data to client applications.  
+   - Provides secure, authenticated access using PQCrypto keys.  
+   - Enables analytics, dashboards, and monitoring tools.
 
 ---
 
 ## 🧩 Features
-- **Real-time event tracking** from smart contracts  
-- **Quantum-safe encryption** using post-quantum algorithms  
-- **Data caching & compression** for high throughput  
-- **Test suite** for validating speed, accuracy, and security  
+- **Real-time smart-contract event tracking**  
+- **Quantum-safe encryption** and key management  
+- **Data caching and compression** for high throughput  
+- **Comprehensive testing** for accuracy and performance  
 
 ---
 
